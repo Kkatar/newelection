@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section id="content-area" class="content-area glass-card" data-page="quiz">
+    <div id="game-container" class="text-center">
+        <h2 class="text-primary section-title">The Election Quiz: Case of the Missing Name</h2>
+        <p class="text-secondary" style="font-size: 1.1rem; margin-bottom: 2rem;">You play a proactive citizen. Will you make the right choices on Election Day?</p>
+        <button id="start-game-btn" class="btn-saffron" style="font-size: 1.2rem; padding: 1rem 2rem;">Start Case</button>
+    </div>
+</section>
+
+<style>
+.game-node {
+    animation: fadeIn 0.5s ease-in-out;
+}
+.game-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(255,255,255,0.7);
+    border: 2px solid var(--glass-border);
+    border-radius: 12px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.game-option:hover {
+    background: white;
+    border-color: var(--saffron);
+    transform: translateX(10px);
+}
+</style>
+{% endblock %}

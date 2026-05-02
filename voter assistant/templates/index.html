@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="dashboard text-center">
+    <h2 class="text-secondary section-title" style="border: none;">Welcome! What would you like to do?</h2>
+    
+    <div style="display: flex; gap: 2rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+        
+        <a href="/dashboard" class="glass-card" style="text-decoration: none; width: 300px; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <h3 class="text-secondary" style="font-size: 1.5rem;" data-i18n="explore">Start Journey</h3>
+            <p class="text-secondary" style="font-size: 0.9rem;" data-i18n="explore_desc">Enter the Learning Map.</p>
+            <button class="btn-saffron" style="width: 100%; margin-top: auto;" data-i18n="start_journey">Start Your Journey &rarr;</button>
+        </a>
+
+        <a href="/registration" class="glass-card" style="text-decoration: none; width: 300px; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <h3 class="text-primary" style="font-size: 1.5rem;" data-i18n="register">Register to Vote</h3>
+            <p class="text-secondary" style="font-size: 0.9rem;" data-i18n="register_desc">Use our step-by-step assistant to prepare your Form 6.</p>
+            <button class="btn-saffron" style="width: 100%; margin-top: auto;">Form 6 Wizard &rarr;</button>
+        </a>
+
+    </div>
+</section>
+{% endblock %}

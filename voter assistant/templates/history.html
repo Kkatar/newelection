@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election History - Voter Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="bg-tricolour">
+    <div class="glass-container main-wrapper">
+        <header class="hero-section" style="position: relative; padding-bottom: 1rem;">
+            <div style="position: absolute; top: 0; left: 0;">
+                <a href="/dashboard" class="btn-glass" style="text-decoration: none; font-size: 0.9rem; padding: 0.6rem 1rem;">&larr; Dashboard</a>
+            </div>
+            <h1 class="text-secondary hero-title" style="font-size: 2.5rem;">Election History</h1>
+        </header>
+
+        <main>
+            <section id="content-area" class="content-area glass-card" data-page="history">
+                <p class="text-secondary text-center">Loading data...</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-container" class="chatbot-container">
+        <div id="chatbot-window" class="chatbot-window glass-card hidden">
+            <div class="chatbot-header">
+                <h3 class="text-primary" style="margin:0; font-size:1.1rem;">Voter Assistant AI</h3>
+                <button id="chatbot-close" class="btn-glass" style="padding:0.2rem 0.5rem; border:none; background:none; font-size:1.2rem;">&times;</button>
+            </div>
+            <div id="chatbot-messages" class="chatbot-messages">
+                <div class="chat-message bot-msg">Hello! I am your Voter Assistant AI. Ask me anything about the election process.</div>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" id="chatbot-input" class="glass-input" placeholder="Type your question..." style="border-radius: 20px 0 0 20px; border-right: none;">
+                <button id="chatbot-send" class="btn-saffron" style="border-radius: 0 20px 20px 0; padding: 0.8rem 1rem;">Send</button>
+            </div>
+        </div>
+        <button id="chatbot-toggle" class="btn-saffron chatbot-toggle-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        </button>
+    </div>
+
+        <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

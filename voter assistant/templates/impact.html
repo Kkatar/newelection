@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section id="content-area" class="content-area glass-card text-center" data-page="impact">
+    <h2 class="text-primary section-title">Vote Impact Visualizer</h2>
+    <p class="text-secondary" style="font-size:1.1rem; margin-bottom: 2rem;">Every Vote Counts. See how small margins decide massive constituencies.</p>
+
+    <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+        <div class="glass-card" style="width: 300px;">
+            <h3 class="text-navy-blue" style="font-size:3rem; color:var(--saffron);">37</h3>
+            <p><strong>Lok Sabha Seats</strong> in 2019 were decided by a margin of less than 2% of total votes.</p>
+        </div>
+        <div class="glass-card" style="width: 300px;">
+            <h3 class="text-navy-blue" style="font-size:3rem; color:var(--india-green);">181</h3>
+            <p><strong>Votes</strong> was the winning margin for the Machhlishahr constituency in UP (2019).</p>
+        </div>
+    </div>
+
+    <div style="margin-top: 3rem; background: rgba(255,255,255,0.6); padding: 2rem; border-radius: 12px;">
+        <h3 class="text-secondary" style="margin-bottom: 1rem;">The Ripple Effect</h3>
+        <p>A single individual encouraging their family (4 votes) to vote creates a ripple that can entirely flip a closely contested polling booth.</p>
+        <div style="height: 20px; width: 100%; background: #ddd; border-radius: 10px; margin-top: 1rem; overflow: hidden; display: flex;">
+            <div style="width: 50.1%; background: var(--india-green); height: 100%;"></div>
+            <div style="width: 49.9%; background: var(--saffron); height: 100%;"></div>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem;">50.1% vs 49.9% - It literally comes down to you.</p>
+    </div>
+</section>
+{% endblock %}
